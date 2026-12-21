@@ -1,0 +1,154 @@
+/* ==========================================
+   UserManagementAPI - Premium Admin Dashboard
+   Bootstrap 5 Based with Custom Styles
+   ========================================== */
+
+/* Root Variables */
+:root {
+    --bs-primary: #6c63ff;
+    --bs-primary-rgb: 108, 99, 255;
+    --bs-secondary: #6c757d;
+    --bs-success: #28a745;
+    --bs-danger: #dc3545;
+    --bs-warning: #ffc107;
+    --bs-light: #f8f9fa;
+    --bs-dark: #343a40;
+    --bs-font-sans-serif: 'Nunito', 'Segoe UI', Tahoma, Arial, sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bs-light);
+}
+::-webkit-scrollbar-thumb {
+    background: #dee2e6;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #adb5bd;
+}
+
+/* Custom Button Styles */
+.btn-premium {
+    background: linear-gradient(135deg, var(--bs-primary), #a78bfa);
+    border: none;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 14px rgba(108, 99, 255, 0.3);
+}
+.btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(108, 99, 255, 0.4);
+    color: white;
+}
+.btn-soft {
+    background: rgba(108, 99, 255, 0.1);
+    border: 1px solid var(--bs-primary);
+    color: var(--bs-primary);
+    transition: all 0.3s ease;
+}
+.btn-soft:hover {
+    background: var(--bs-primary);
+    color: white;
+}
+.btn-ghost {
+    background: transparent;
+    border: none;
+    color: var(--bs-dark);
+    padding: 0;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.btn-ghost:hover {
+    color: var(--bs-primary);
+}
+
+/* Card Hover Effect */
+.card-hover {
+    transition: all 0.3s ease;
+    border: none;
+}
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Badge Styles */
+.badge-premium {
+    background: var(--bs-gradient);
+    padding: 0.45em 0.65em;
+    font-weight: 600;
+}
+
+/* Table Row Hover */
+.table-hover tbody tr:hover {
+    background: rgba(108, 99, 255, 0.03);
+}
+
+/* Form Inputs */
+.form-control:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(108, 99, 255, 0.15);
+}
+
+/* Alert Styles */
+.alert-premium {
+    border: none;
+    background: rgba(108, 99, 255, 0.1);
+    color: var(--bs-primary);
+}
+
+/* Sidebar Nav */
+.sidebar-nav .nav-link {
+    color: #6c757d;
+    font-weight: 500;
+    padding: 0.75rem 1.25rem;
+    margin: 2px 0;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+.sidebar-nav .nav-link:hover,
+.sidebar-nav .nav-link.active {
+    background: rgba(108, 99, 255, 0.1);
+    color: var(--bs-primary);
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    width: 24px;
+    height: 24px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid var(--bs-primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: #6c757d;
+}
+
+/* Modal Customizations */
+.modal-content {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Focus States */
+*:focus-visible {
+    outline: 2px solid var(--bs-primary);
+    outline-offset: 2px;
+}

@@ -1,0 +1,38 @@
+{
+  "name": "usermanagementapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "jest --testPathPatterns='tests/' --coverage",
+    "test:unit": "jest --testPathPatterns='tests/unit/' --coverage",
+    "test:integration": "jest --testPathPatterns='tests/integration/' --coverage",
+    "test:security": "jest --testPathPatterns='tests/security/' --coverage",
+    "test:coverage": "jest --coverage --coverageReporters=text,lcov,html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "express-validator": "^7.3.2",
+    "helmet": "^9.0.0",
+    "jest": "^30.5.2",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.26.6",
+    "supertest": "^7.3.2",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
